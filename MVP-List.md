@@ -3,7 +3,7 @@ OkCupets, a OkCupid clone, is a "matching" services to match people who are seek
 1. New account creation, login, and guest/demo login
 2. Production README
 3. Hosting on Heroku
-4. Profiles
-5. Likes/Stars
-6. Questionnaire for matching algorithm
-7. User messaging
+4. Browse and search pets by location and 'looking for'
+5. Messaging
+6. Questions
+7. Match percentages based on question answers
