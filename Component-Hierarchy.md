@@ -5,7 +5,7 @@ I have no idea what I am doing...
 
 Functional Component Hierarchy
 * `Root`
-** `App`
+* `App`
 `NavBar`
 `Mainpage`
 `Footer`
