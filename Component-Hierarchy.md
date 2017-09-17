@@ -5,11 +5,11 @@ I have no idea what I am doing...
 
 Functional Component Hierarchy
 * `Root`
-** `App`
-*** `NavBar`
-*** `Mainpage`
-*** `Footer`
+`App`
+`NavBar`
+`Mainpage`
+`Footer`
 
 NavBar
 * `NavBar`
-** Components:
+Components:
