@@ -6,10 +6,18 @@ I have no idea what I am doing...
 Functional Component Hierarchy
 * `Root`
    * `App`
-`NavBar`
-`Mainpage`
-`Footer`
+        * `NavBar`
+        * `Mainpage`
+        * `Footer`
 
 NavBar
 * `NavBar`
 Components:
+    * `SessionButtonsContainer` + `SessionButtons`
+        * State: `session`
+
+Profile
+* ProfileContainer
+
+Session
+
