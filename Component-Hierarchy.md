@@ -17,7 +17,18 @@ Components:
         * State: `session`
 
 Profile
-* ProfileContainer
+* `ProfileContainer`
+    * Route: `/#/users/:userId`
+    * State: `users`, `conversation`
+    * Components:
+        * ``
+            * ``
+
+Browse
+
+Messaging
 
 Session
-
+* `SessionFormContainer` + `SessionForm`
+    * Route: `/#/signup` and `/#/login`
+    * State: `errors.login`
