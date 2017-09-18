@@ -1,6 +1,6 @@
-Welcome to the OkCupet wiki!
+Welcome to the OKCupet wiki!
 
-# OkCupet Proposal
+# OKCupet Proposal
 
 + [MVP List](mvp-list)
 + [Schema](schema)
