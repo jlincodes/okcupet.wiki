@@ -1,5 +1,0 @@
-Session Form
-
-Profile
-
-Messaging
