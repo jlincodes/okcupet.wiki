@@ -1,22 +1,19 @@
-I have no idea what I am doing...
-
 ![no idea what I'm doing](https://img.memecdn.com/i-have-no-idea-what-im-doing_o_865021.gif)
 
-
-Functional Component Hierarchy
+## Functional Component Hierarchy
 * `Root`
    * `App`
         * `NavBar`
         * `Mainpage`
         * `Footer`
 
-NavBar
+## NavBar
 * `NavBar`
 Components:
     * `SessionButtonsContainer` + `SessionButtons`
         * State: `session`
 
-Profile
+## Profile
 * `ProfileContainer`
     * Route: `/#/users/:userId`
     * State: `users`, `conversation`
@@ -24,11 +21,21 @@ Profile
         * ``
             * ``
 
-Browse
+## Browse
+* `MatchesContainer` + `Matches`
+    * Route: `/#/match`
+    * State: `users`
+    * Components:
+        * `MatchItem`
 
-Messaging
+## Messaging
+* `MessagesContainer` + `Messages`
+    * Route: `/#/messages`
+    * State: ``
+    * Components:
+        * `ConversationContainer` + `Conversation`
 
-Session
+## Session
 * `SessionFormContainer` + `SessionForm`
     * Route: `/#/signup` and `/#/login`
     * State: `errors.login`
