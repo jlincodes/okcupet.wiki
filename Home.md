@@ -7,4 +7,4 @@ Welcome to the OKCupet wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframe](wireframes)
++ [Wireframe](wireframe)
