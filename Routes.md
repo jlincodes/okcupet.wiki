@@ -1,7 +1,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/` 
+* `GET /api/users/` - returns users
 * `POST /api/users/` - user sign up
 
 ### `session` 
