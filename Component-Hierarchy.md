@@ -18,8 +18,8 @@ Components:
     * Route: `/#/users/:userId`
     * State: `users`, `conversation`
     * Components:
-        * ``
-            * ``
+        * `Questions` + `QuestionsContainer`
+        * `QuestionForm` + `QuestionFormContainer`
 
 ## Browse
 * `MatchesContainer` + `Matches`
