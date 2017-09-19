@@ -16,6 +16,7 @@ Database Schema
 |`updated_at`|datetime|not null|
 
 ## Pets
+|column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
