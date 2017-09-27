@@ -20,7 +20,7 @@ Database Schema
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
-|`type`|string|not null|
+|`animal_type`|string|not null|
 |`age`|integer|not null|
 |`img_url`|string|not null|
 |`location`|string|optional|
@@ -31,30 +31,44 @@ Database Schema
 ## Question
 |column name|data type|details|
 |---|---|---|
-|`title`|text||
+|`id`|`integer`|not null|
+|`user_question`|text|not_null|
+|`pet_question`|text|not_null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-## Answer
+## User_Response
 |column name|data type|details|
 |---|---|---|
+|`id`|integer|not null|
 |`body`|text|not null|
 |`question_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-## Response
+## Pet_Response
 |column name|data type|details|
 |---|---|---|
-|`answer_id`|integer|not null|
-|`user_id`|integer|not null|
+|`id`|integer|not null|
+|`body`|text|not null|
+|`question_id`|integer|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+## Conversation
+|column name|data type|details|
+|---|---|---|
+|`id`|integer|not null|
+|`sender_id`|integer|not null|
+|`recipient_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 ## Messages
 |column name|data type|details|
 |---|---|---|
-|`author_id`|integer|not null|
+|`id`|integer|not null|
 |`body`|text|not null|
+|`author_id`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
