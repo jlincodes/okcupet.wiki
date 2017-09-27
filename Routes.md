@@ -25,10 +25,9 @@
 
 ## Frontend Routes
 
-* `/login`
-* `/signup`
+* `/` - splash page with log in, sign up, demo log in
 * `/users/:userId` - user profile
-* `/matches` - browse matches
-* `/question` - questions
+* `/` - browse matches, only if logged in
+* `/questions` - questions
 * `/messages` - message inbox
-* `/message` - message conversation
+* `/messages/messageId` - message conversation
