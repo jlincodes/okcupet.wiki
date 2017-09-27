@@ -5,8 +5,8 @@ Database Schema
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`username`|string|not null, indexed, unique|
-|`email`|string|not null, indexed, unique|
-|`img_url`|string|not null|
+|`email`|string|optional|
+|`img_url`|string|optional|
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`organization`|boolean|not null|
@@ -25,13 +25,14 @@ Database Schema
 |`img_url`|string|not null|
 |`location`|string|optional|
 |`summary`|string|optional|
+|`user_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 ## Question
 |column name|data type|details|
 |---|---|---|
-|`id`|`integer`|not null|
+|`id`|integer|not null, primary key|
 |`user_question`|text|not_null|
 |`pet_question`|text|not_null|
 |`created_at`|datetime|not null|
@@ -40,35 +41,35 @@ Database Schema
 ## User_Response
 |column name|data type|details|
 |---|---|---|
-|`id`|integer|not null|
+|`id`|integer|not null, primary key|
 |`body`|text|not null|
-|`question_id`|integer|not null|
+|`question_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 ## Pet_Response
 |column name|data type|details|
 |---|---|---|
-|`id`|integer|not null|
+|`id`|integer|not null, primary key|
 |`body`|text|not null|
-|`question_id`|integer|not null|
+|`question_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 ## Conversation
 |column name|data type|details|
 |---|---|---|
-|`id`|integer|not null|
-|`sender_id`|integer|not null|
-|`recipient_id`|integer|not null|
+|`id`|integer|not null, primary key|
+|`sender_id`|integer|not null, foreign key|
+|`recipient_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 ## Messages
 |column name|data type|details|
 |---|---|---|
-|`id`|integer|not null|
+|`id`|integer|not null, primary key|
 |`body`|text|not null|
-|`author_id`|integer|not null|
+|`author_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
