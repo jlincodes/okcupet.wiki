@@ -1,4 +1,4 @@
-OkCupets, a OkCupid clone, is a "matching" services to match people who are seeking to adopt or foster pets and animals that need furr-ever homes.
+OKCupets, an OKCupid clone, is a "matching" services to match people who are seeking to adopt or foster pets and animals that need furr-ever homes.
 
 1. New account creation, login, and guest/demo login
 2. Production README
